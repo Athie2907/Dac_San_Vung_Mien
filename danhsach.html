@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách món ăn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Danh sách món ăn đặc sản</h1>
+        <nav>
+            <a href="index.html">Trang chủ</a>
+            <a href="gioithieu.html">Giới thiệu</a>
+            <a href="lienhe.html">Liên hệ</a>
+        </nav>
+    </header>
+    <section class="filter">
+        <button onclick="filterRegion('all')">Tất cả</button>
+        <button onclick="filterRegion('bac')">Miền Bắc</button>
+        <button onclick="filterRegion('trung')">Miền Trung</button>
+        <button onclick="filterRegion('nam')">Miền Nam</button>
+    </section>
+    <section class="cards" id="dishList">
+        <div class="card bac">
+            <img src="image/pho_bo_ha_noi.jpg">
+            <h3>Phở bò Hà Nội</h3>
+            <p>Đặc sản miền Bắc</p>
+            <a href="chitiet_pho.html" class="btn">Xem chi tiết</a>
+        </div>
+
+        <div class="card trung">
+            <img src="image/banh_xeo.jpg">
+            <h3>Bánh xèo Miền Trung</h3>
+            <p>Đặc sản miền Trung</p>
+            <a href="chitiet_banhxeo.html" class="btn">Xem chi tiết</a>
+        </div>
+
+        <div class="card nam">
+            <img src="image/com_tam.jpg">
+            <h3>Cơm tấm Sài Gòn</h3>
+            <p>Đặc sản miền Nam</p>
+            <a href="chitiet_comtam.html" class="btn">Xem chi tiết</a>
+        </div>
+
+        <div class="card bac">
+            <img src="image/bun-cha.jpg">
+            <h3>Bún chả</h3>
+            <p>Đặc sản miền Bắc</p>
+            <a href="chitiet_buncha.html" class="btn">Xem chi tiết</a>
+        </div>
+
+        <div class="card nam">
+            <img src="image/bun_mam.jpg">
+            <h3>Bún mắm</h3>
+            <p>Đặc sảm miền Nam</p>
+            <a href="chitiet_bunmam.html" class="btn">Xem chi tiết</a>
+        </div>
+
+        <div class="card trung">
+            <img src="image/bun_bo.jpg">
+            <h3>Bún bò Huế</h3>
+            <p>Đặc sảm miền Trung</p>
+            <a href="chitiet_bunbo.html" class="btn">Xem chi tiết</a>
+        </div>
+    </section>
+    <footer>
+        <p>© 2025 Đặc sản Việt Nam</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
